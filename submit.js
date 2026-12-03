@@ -3,6 +3,7 @@ const KEYS = {
   full: "BCAABBCDABCADBCADBCADBCADBACDA",
   A: "CABDABDCACBDBCADBCADBCADB",
   B: "BDACBDACBADCADBCABDCADCBA",
+  C: "BCACBCCBCCABADBBBCBBBABBB",
 };
 module.exports = async (req, res) => {
   if (req.method !== "POST") return res.status(405).end();
