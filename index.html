@@ -35,7 +35,80 @@ input{width:100%;padding:12px;border:1px solid var(--bd);border-radius:10px;back
 </style></head><body><div class="w"><div class="top"><b>Computer Science Foundation</b><div class="lang" id="lg"></div></div><div id="app"></div></div>
 <script>
 const MIN=20;
-const T={A:{n:25,ans:"CABDABDCACBDBCADBCADBCADB",uz:`Protsessor bilan to’g’ridan-to’g’ri ishlaydigan, tez, lekin vaqtinchalik xotira qaysi?|HDD|SSD|Tezkor xotira (RAM)|Fleshka
+const T={C:{n:25,ans:"BCACBCCBCCABADBBBCBBBABBB",uz:`Kompyuterning doimiy xotirasi (RAM) da saqlanadigan va operatsion tizim yuklanishidan oldin apparat ta’minotini boshqaruvchi asosiy dasturiy ta’minot qaysi?|RAM|BIOS / UEFI|CPU|HDD
+Operatsion tizimda fayl yoki papkani savatchaga (Recycle Bin) tashlamasdan, xotiradan butunlay o’chirib yuborish uchun qaysi tugmalar birikmasi bosiladi?|Ctrl + D|Alt + Delete|Shift + Delete|Ctrl + Z
+Markaziy protsessor (CPU) va tezkor xotira (RAM) o’rtasida ma’lumot almashinuvini tezlashtirish uchun xizmat qiladigan o’ta tezkor xotira turi qanday ataladi?|Kesh (Cache) xotira|Tashqi xotira|Optik disk|Virtual xotira
+Foydalanuvchi kompyuteriga yashirincha kirib, uning fayllarini shifrlab qo’yadigan va ularni ochish evaziga pul (to’lov) talab qiladigan zararli dastur turi nima?|Spyware|Adware|Ransomware|Firewall
+Internet tarmog’ida ma’lumotlarning xavfsiz uzatilishini ta’minlash maqsadida ularni maxfiy kodga aylantirish jarayoni qanday nomlanadi?|Arxivlash|Shifrlash (Kriptografiya)|Formatlash|Indekslash
+Tarmoqqa ulangan har bir qurilmaning tarmoq kartasiga ishlab chiqaruvchi tomonidan biriktiriladigan noyob fizik manzil nima deb ataladi?|IP manzil|URL manzil|MAC manzil|DNS manzil
+Veb-sahifalarni serverdan brauzerga yuklab olish va ko’rsatish uchun ishlatiladigan asosiy gipermatn uzatish protokoli qaysi?|FTP|SMTP|HTTP|SSH
+Git versiyalarni boshqarish tizimida joriy loyiha papkasida yangi mahalliy ombor (repository) yaratish uchun qaysi buyruq bajariladi?|git start|git init|git clone|git push
+Git tizimida fayllarning joriy holatini (qaysi fayllar o’zgargani yoki commit ga tayyorligini) tekshirish uchun qaysi buyruq qo’llaniladi?|git log|git check|git status|git branch
+Algoritmning chekli sondagi qadamlardan so’ng albatta aniq bir natija berib tugashi kerakligini anglatuvchi xossasi qaysi?|Ommaviylik|Diskretlik|Natijaviylik (Cheklilik)|Tushunarlilik
+Algoritmning bitta turdagi barcha masalalar uchun bir xil ishlay olish qobiliyati qanday nomlanadi?|Ommaviylik|Aniqlik|Ketma-ketlik|Samaradorlik
+Flowgorithm dasturida foydalanuvchidan klaviatura orqali ma’lumot kiritishni so’rash uchun qaysi blokdan foydalaniladi?|Output (Chiqarish)|Input (Kiritish)|Assign (O’zlashtirish)|Declare (E’lon qilish)
+Flowgorithm muhitida yangi o’zgaruvchi yaratish va uning ma’lumot turini (Integer, Real, String, Boolean) belgilash uchun qaysi blok ishlatiladi?|Declare|Assign|Call|Comment
+Flowgorithm’da faqat True (Rost) yoki False (Yolg’on) qiymatlarini qabul qiluvchi ma’lumot turi qanday ataladi?|Integer|Real|String|Boolean
+Flowgorithm’da butun sonni ikkinchi butun songa bo’lganda qoldiqni topish uchun qaysi arifmetik operator qo’llaniladi?|/|% (yoki Mod)|*|^
+Quyidagi mantiqiy ifoda natijasi nima bo’ladi, agar A = 10 va B = 5 bo’lsa: (A > 15) OR (B == 5)?|False|True|15|Xatolik yuz beradi
+Mantiqiy NOT operatori berilgan shart ustida qanday amal bajaradi?|Ikkita shartni birlashtiradi|Shartning mantiqiy qiymatini teskarisiga (True ni False ga) o’zgartiradi|Faqat sonlarni taqqoslaydi|O’zgaruvchiga yangi qiymat beradi
+Tarmoqlanuvchi algoritmlarda shart tekshirilgandan so’ng ikkita yo’nalish (True va False) oxir-oqibat qayerda birlashadi?|Boshlanish blokida|Shart blokining o’zida|Tarmoqlanish tugagan nuqtada (umumiy oqim chizig’ida)|Ular hech qachon birlashmaydi
+Bir nechta ketma-ket shartlarni tekshirish (masalan, haftaning kun raqamiga qarab nomini chiqarish) uchun qanday tarmoqlanish tuzilmasi qo’llaniladi?|Chiziqli tuzilma|Ichma-ich joylashgan shartlar (Nested If)|Cheksiz sikl|Oddiy o’zlashtirish
+Flowgorithm’da While sikl operatorining asosiy ishlash prinsipi qanday?|Avval sikl tanasini bajaradi, keyin shartni tekshiradi|Avval shartni tekshiradi, agar shart True bo’lsa, sikl tanasini bajaradi|Shart False bo’lgandagina sikl tanasini ishga tushiradi|Faqat 10 marta takrorlanib to’xtaydi
+Flowgorithm’da Do (Do-While) sikl operatorining While operatoridan asosiy farqi nimada?|Do sikli hech qachon to’xtamaydi|Do sikli shart yolg’on bo’lsa ham kamida bir marta bajariladi|Do siklida shart tekshirilmaydi|Do sikli faqat matnlar bilan ishlaydi
+Flowgorithm’da For sikl operatorini sozlashda qaysi uchta asosiy parametr ko’rsatilishi shart?|O’zgaruvchi nomi, boshlang’ich qiymat, yakuniy qiymat (va qadam)|Faqat shart va natija|Fayl nomi, turi va hajmi|Kiritish, chiqarish va to’xtatish buyruqlari
+Agar For siklida boshlang’ich qiymat 1, yakuniy qiymat 10 va qadam (Step) 2 qilib belgilansa, sikl nechta takrorlanishni amalga oshiradi?|10 marta|5 marta|4 marta|2 marta
+Sikl ichida yig’indini hisoblash algoritmida (sum = sum + i) o’zgaruvchiga sikl boshlanishidan oldin qanday boshlang’ich qiymat berilishi kerak?|1|0|-1|Qiymat berish shart emas
+Sikl ichida ko’paytmani hisoblash algoritmida (prod = prod * i) o’zgaruvchiga sikl boshlanishidan oldin qanday boshlang’ich qiymat berilishi to’g’ri bo’ladi?|0|1|10|Null`,ru:`Какое основное программное обеспечение, хранящееся в постоянной памяти компьютера (RAM) и управляющее аппаратной частью до загрузки операционной системы?|RAM|BIOS / UEFI|CPU|HDD
+Какое сочетание клавиш нужно нажать, чтобы удалить файл или папку полностью, минуя Корзину (Recycle Bin)?|Ctrl + D|Alt + Delete|Shift + Delete|Ctrl + Z
+Как называется сверхбыстрая память, ускоряющая обмен данными между центральным процессором (CPU) и оперативной памятью (RAM)?|Кэш-память (Cache)|Внешняя память|Оптический диск|Виртуальная память
+Как называется вредоносная программа, которая скрытно проникает на компьютер, шифрует файлы и требует выкуп за их расшифровку?|Spyware|Adware|Ransomware|Firewall
+Как называется процесс превращения данных в секретный код для их безопасной передачи по сети Интернет?|Архивация|Шифрование (Криптография)|Форматирование|Индексирование
+Как называется уникальный физический адрес, присваиваемый производителем сетевой карте каждого устройства в сети?|IP-адрес|URL-адрес|MAC-адрес|DNS-адрес
+Какой основной протокол передачи гипертекста используется для загрузки веб-страниц с сервера в браузер и их отображения?|FTP|SMTP|HTTP|SSH
+Какая команда выполняется в системе контроля версий Git для создания нового локального репозитория в папке текущего проекта?|git start|git init|git clone|git push
+Какая команда Git используется для проверки текущего состояния файлов (какие файлы изменены или готовы к commit)?|git log|git check|git status|git branch
+Какое свойство алгоритма означает, что он после конечного числа шагов обязательно завершается и даёт определённый результат?|Массовость|Дискретность|Результативность (Конечность)|Понятность
+Как называется способность алгоритма одинаково работать для всех задач одного типа?|Массовость|Точность|Последовательность|Эффективность
+Какой блок используется в программе Flowgorithm для запроса ввода данных с клавиатуры?|Output (Вывод)|Input (Ввод)|Assign (Присваивание)|Declare (Объявление)
+Какой блок используется в среде Flowgorithm для создания новой переменной и определения её типа данных (Integer, Real, String, Boolean)?|Declare|Assign|Call|Comment
+Как называется тип данных во Flowgorithm, принимающий только значения True (Истина) или False (Ложь)?|Integer|Real|String|Boolean
+Какой арифметический оператор во Flowgorithm используется для нахождения остатка от деления одного целого числа на другое?|/|% (или Mod)|*|^
+Каков будет результат логического выражения, если A = 10 и B = 5: (A > 15) OR (B == 5)?|False|True|15|Возникнет ошибка
+Какое действие выполняет логический оператор NOT над заданным условием?|Объединяет два условия|Меняет логическое значение условия на противоположное (True на False)|Только сравнивает числа|Присваивает переменной новое значение
+Где в разветвляющихся алгоритмах после проверки условия два направления (True и False) в итоге объединяются?|В блоке начала|В самом блоке условия|В точке окончания ветвления (на общей линии потока)|Они никогда не объединяются
+Какая структура ветвления применяется для проверки нескольких последовательных условий (например, вывода названия дня недели по его номеру)?|Линейная структура|Вложенные условия (Nested If)|Бесконечный цикл|Простое присваивание
+Каков основной принцип работы оператора цикла While во Flowgorithm?|Сначала выполняет тело цикла, затем проверяет условие|Сначала проверяет условие, и если оно True, выполняет тело цикла|Запускает тело цикла только тогда, когда условие False|Повторяется только 10 раз и останавливается
+В чём основное отличие оператора цикла Do (Do-While) от оператора While во Flowgorithm?|Цикл Do никогда не останавливается|Цикл Do выполняется хотя бы один раз, даже если условие ложно|В цикле Do условие не проверяется|Цикл Do работает только с текстом
+Какие три основных параметра необходимо указать при настройке оператора цикла For во Flowgorithm?|Имя переменной, начальное значение, конечное значение (и шаг)|Только условие и результат|Имя, тип и размер файла|Команды ввода, вывода и остановки
+Сколько повторений выполнит цикл For, если начальное значение равно 1, конечное значение 10, а шаг (Step) равен 2?|10 раз|5 раз|4 раза|2 раза
+Какое начальное значение необходимо задать переменной перед началом цикла в алгоритме вычисления суммы (sum = sum + i)?|1|0|-1|Задавать значение не обязательно
+Какое начальное значение правильно задать переменной перед началом цикла в алгоритме вычисления произведения (prod = prod * i)?|0|1|10|Null`,kk:`Kompyuterdiń turaqlı yadı (RAM) da saqlanatuǵın hám operatsion sistema júklenbesten aldın apparat támiynatın basqaratuǵın tiykarǵı baǵdarlamalıq támiynat qaysı?|RAM|BIOS / UEFI|CPU|HDD
+Operatsion sistemada fayl yamasa papkanı sebetke (Recycle Bin) taslamastan, yadtan pútinley óshiriw ushın qaysı túymeler kombinaciyası basıladı?|Ctrl + D|Alt + Delete|Shift + Delete|Ctrl + Z
+Orayıy processor (CPU) hám operativ yad (RAM) arasında maǵlıwmat almasıwın tezletiw ushın xızmet etetuǵın ayrıqsha tez yad túri qalay ataladı?|Kesh (Cache) yad|Sırtqı yad|Optikalıq disk|Virtual yad
+Paydalanıwshı kompyuterine jasırın kirip, faylların shifrlap qoyatuǵın hám olardı ashıw ushın pul (tólem) talap etetuǵın zıyanlı baǵdarlama túri qaysı?|Spyware|Adware|Ransomware|Firewall
+Internet tarmaǵında maǵlıwmatlardıń qáwipsiz uzatılıwın támiyinlew maqsetinde olardı jasırın kodqa aylandırıw procesi qalay ataladı?|Arxivlew|Shifrlaw (Kriptografiya)|Formatlaw|Indekslew
+Tarmaqqa ulanǵan hár bir qurılmanıń tarmaq kartasına islep shıǵarıwshı tárepinen biriktiriletuǵın ayrıqsha fizikalıq mánzil ne dep ataladı?|IP mánzil|URL mánzil|MAC mánzil|DNS mánzil
+Veb-betlerdi serverden brauzerge júklep alıw hám kórsetiw ushın isletiletuǵın tiykarǵı gipertekst uzatıw protokolı qaysı?|FTP|SMTP|HTTP|SSH
+Git versiyalardı basqarıw sistemasında házirgi joybar papkasında jańa jergilikli ambar (repository) jaratıw ushın qaysı buyrıq orınlanadı?|git start|git init|git clone|git push
+Git sistemasında fayllardıń házirgi jaǵdayın (qaysı fayllar ózgergeni yamasa commit ke tayar ekenin) tekseriw ushın qaysı buyrıq qollanıladı?|git log|git check|git status|git branch
+Algoritmniń shekli sandaǵı qádemlerden soń álbette anıq bir nátiyje berip tamamlanıwı kerekligin ańlatatuǵın qásiyeti qaysı?|Ommalıq|Diskretlik|Nátiyjelilik (Shekliligi)|Túsiniklilik
+Algoritmniń bir túrdegi barlıq máselelerde birdey isley alıw qábileti qalay ataladı?|Ommalıq|Anıqlıq|Izbe-izlik|Ónimdarlıq
+Flowgorithm baǵdarlamasında paydalanıwshıdan klaviatura arqalı maǵlıwmat kiritiwdi soraw ushın qaysı blok isletiledi?|Output (Shıǵarıw)|Input (Kiritiw)|Assign (Ózlestiriw)|Declare (Járiyalaw)
+Flowgorithm ortalıǵında jańa ózgeriwshi jaratıw hám onıń maǵlıwmat túrin (Integer, Real, String, Boolean) belgilew ushın qaysı blok isletiledi?|Declare|Assign|Call|Comment
+Flowgorithm de tek True (Rás) yamasa False (Jalǵan) mánislerin qabıllaytuǵın maǵlıwmat túri qalay ataladı?|Integer|Real|String|Boolean
+Flowgorithm de pútin sandı ekinshi pútin sanǵa bólgende qaldıqtı tabıw ushın qaysı arifmetikalıq operator qollanıladı?|/|% (yamasa Mod)|*|^
+Tómendegi logikalıq ańlatpanıń nátiyjesi ne boladı, eger A = 10 hám B = 5 bolsa: (A > 15) OR (B == 5)?|False|True|15|Qátelik júz beredi
+Logikalıq NOT operatorı berilgen shárt ústinde qanday ámel orınlaydı?|Eki shárttı birlestiredi|Shárttiń logikalıq mánisin kerisine (True tı False qa) ózgertedi|Tek sanlardı salıstıradı|Ózgeriwshige jańa mánis beredi
+Tarmaqlanıwshı algoritmlerde shárt tekserilgennen soń eki baǵıt (True hám False) aqır-aqıbetinde qayerde birlesedi?|Baslanıw blokında|Shárt blokınıń ózinde|Tarmaqlanıw tamamlanǵan noqatta (ulıwma aǵım sızıǵında)|Olar hesh qashan birlespeydi
+Bir neshe izbe-iz shárttı tekseriw (mısalı, hápte kúniniń nomerine qarap atın shıǵarıw) ushın qanday tarmaqlanıw dúzilisi qollanıladı?|Sızıqlı dúzilis|Ishme-ish jaylasqan shártler (Nested If)|Sheksiz cikl|Ápiwayı ózlestiriw
+Flowgorithm de While cikl operatorınıń tiykarǵı islew principi qanday?|Aldın cikl denesin orınlaydı, soń shárttı tekseredi|Aldın shárttı tekseredi, eger shárt True bolsa, cikl denesin orınlaydı|Shárt False bolǵanda ǵana cikl denesin iske túsiredi|Tek 10 ret tákirarlanıp toqtaydı
+Flowgorithm de Do (Do-While) cikl operatorınıń While operatorınan tiykarǵı parqı nede?|Do cikli hesh qashan toqtamaydı|Do cikli shárt jalǵan bolsa da keminde bir ret orınlanadı|Do ciklinde shárt tekserilmeydi|Do cikli tek tekstler menen isleydi
+Flowgorithm de For cikl operatorın sazlawda qaysı úsh tiykarǵı parametr kórsetiliwi shárt?|Ózgeriwshi atı, baslanǵısh mánis, juwmaqlawshı mánis (hám qádem)|Tek shárt hám nátiyje|Fayl atı, túri hám kólemi|Kiritiw, shıǵarıw hám toqtatıw buyrıqları
+Eger For ciklinde baslanǵısh mánis 1, juwmaqlawshı mánis 10 hám qádem (Step) 2 etip belgilense, cikl neshe tákirarlanıwdı ámelge asıradı?|10 ret|5 ret|4 ret|2 ret
+Cikl ishinde jıyındını esaplaw algoritminde (sum = sum + i) ózgeriwshige cikl baslanıwınan aldın qanday baslanǵısh mánis beriliwi kerek?|1|0|-1|Mánis beriw shárt emes
+Cikl ishinde kóbeymeni esaplaw algoritminde (prod = prod * i) ózgeriwshige cikl baslanıwınan aldın qanday baslanǵısh mánis beriliwi durıs boladı?|0|1|10|Null`},
+A:{n:25,ans:"CABDABDCACBDBCADBCADBCADB",uz:`Protsessor bilan to’g’ridan-to’g’ri ishlaydigan, tez, lekin vaqtinchalik xotira qaysi?|HDD|SSD|Tezkor xotira (RAM)|Fleshka
 Protsessorning ish unumdorligiga ta’sir qiluvchi asosiy ko’rsatkichlar qaysilar?|Yadrolar soni va takt chastotasi|Monitor o’lchami va yorqinligi|Klaviatura tugmalari soni|Printerning chop etish tezligi
 Quyidagilardan qaysi biri operatsion tizim hisoblanadi?|Microsoft Excel|Windows|Google Chrome|Telegram
 1 KB necha baytga teng (1024 hisobida)?|8|100|1000|1024
@@ -274,9 +347,9 @@ uz:{n:"Ism va familiya",c:"Sinf",st:"Testni boshlash",inf:"30 ta savol · 20 daq
 ru:{n:"Фамилия и имя",c:"Класс",st:"Начать тест",inf:"30 вопросов · 20 минут. После каждого ответа показывается правильный вариант.",need:"Введите имя и класс",q:"Вопрос",nx:"Далее",fn:"Завершить",ok:"Верно!",bad:"Неверно. Правильный ответ:",res:"Результат",sc:"Баллы",pc:"Процент",tm:"Время",rv:"Разбор ошибок",none:"Ошибок нет — отличный результат!",ag:"Пройти заново",cp:"Скопировать результат",cd:"Скопировано",sv:"Результат сохранён для учителя",ns:"Результат не сохранён — покажите баллы учителю",tu:"Время вышло!",ya:"Ваш ответ:",ca:"Правильный ответ:",ad:"Админ",lgn:"Логин",pw:"Пароль",en:"Войти",wr:"Неверный логин или пароль",np:"Чтобы видеть результаты, войдите в claude.ai под аккаунтом администратора",bk:"Назад",em:"Результатов пока нет",dt:"Дата",lg:"Язык",rf:"Обновить",cs:"Скачать CSV",dn:"Нет ответа"},
 kk:{n:"Atı-jóni",c:"Klass",st:"Testti baslaw",inf:"30 soraw · 20 minut. Hár bir juwaptan soń durıs juwap kórsetiledi.",need:"Atı-jóni hám klassıńızdı kiritiń",q:"Soraw",nx:"Keyingi",fn:"Juwmaqlaw",ok:"Durıs!",bad:"Qate. Durıs juwap:",res:"Nátiyje",sc:"Ball",pc:"Procent",tm:"Waqıt",rv:"Qatelerdi talqılaw",none:"Qate joq — ájayıp nátiyje!",ag:"Qaytadan tapsırıw",cp:"Nátiyjeni kóshiriw",cd:"Kóshirildi",sv:"Nátiyje oqıtıwshıǵa saqlandı",ns:"Nátiyje saqlanbadı — balıńızdı oqıtıwshıǵa kórsetiń",tu:"Waqıt tamamlandı!",ya:"Sizdiń juwabıńız:",ca:"Durıs juwap:",ad:"Admin",lgn:"Login",pw:"Parol",en:"Kiriw",wr:"Login yamasa parol qate",np:"Nátiyjelerdi kóriw ushın claude.ai ta admin akkauntıńız benen kiriń",bk:"Artqa",em:"Házirshe nátiyjeler joq",dt:"Sáne",lg:"Til",rf:"Jańalaw",cs:"CSV júklep alıw",dn:"Juwap berilmegen"}};
 const LX={
-uz:{inf:"{n} ta savol · 20 daqiqa.  Har bir javobdan so’ng to’g’ri javob ko’rsatiladi.",va:"A variant",vb:"B variant",vf:"Umumiy test (30 ta)",tt:"Test"},
-ru:{inf:"{n} вопросов · 20 минут. После каждого ответа показывается правильный вариант.",va:"Вариант A",vb:"Вариант B",vf:"Общий тест (30)",tt:"Тест"},
-kk:{inf:"{n} soraw · 20 minut. Hár bir juwaptan soń durıs juwap kórsetiledi.",va:"A variant",vb:"B variant",vf:"Uliwma test (30 soraw)",tt:"Test"}};
+uz:{inf:"{n} ta savol · 20 daqiqa. Savollar har bir o’quvchi uchun aralashtirib beriladi. Har bir javobdan so’ng to’g’ri javob ko’rsatiladi.",va:"A variant",vb:"B variant",vf:"Umumiy test (30 ta)",vc:"C test (25 ta)",tt:"Test"},
+ru:{inf:"{n} вопросов · 20 минут. Вопросы перемешиваются для каждого ученика. После каждого ответа показывается правильный вариант.",va:"Вариант A",vb:"Вариант B",vf:"Общий тест (30)",vc:"Тест C (25)",tt:"Тест"},
+kk:{inf:"{n} soraw · 20 minut. Sorawlar hár bir oqıwshı ushın aralastırıp beriledi. Hár bir juwaptan soń durıs juwap kórsetiledi.",va:"A variant",vb:"B variant",vf:"Uliwma test (30 soraw)",vc:"C test (25 soraw)",tt:"Test"}};
 for(const l in LX)Object.assign(L[l],LX[l]);
 const D={};for(const k in T){D[k]={};for(const l of["uz","ru","kk"])D[k][l]=T[k][l].split("\n").map(x=>x.split("|"))}
 const S={lang:"uz",scr:"start",test:"A",name:"",cls:"",ord:[],p:0,a:[],t0:0,spent:0,saved:null,cred:null,rows:[],to:false};
@@ -286,12 +359,12 @@ const AB="ABCD",N=()=>T[S.test].n,KEY=i=>T[S.test].ans.charCodeAt(i)-65;
 const left=()=>Math.max(0,MIN*60-Math.floor((Date.now()-S.t0)/1000)),fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
 const score=()=>S.a.reduce((n,v,i)=>n+(v===KEY(i)?1:0),0);
 const shuffle=n=>{const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const tn=k=>k==="full"?t("vf"):k==="A"?t("va"):t("vb");
+const tn=k=>k==="full"?t("vf"):k==="A"?t("va"):k==="B"?t("vb"):t("vc");
 function langBar(){$("lg").innerHTML=["uz","ru","kk"].map(l=>`<button class="${S.lang===l?"on":""}" data-l="${l}">${{uz:"O’zb",ru:"Рус",kk:"Qar"}[l]}</button>`).join("");document.documentElement.lang=S.lang==="kk"?"kk":S.lang}
 $("lg").onclick=e=>{const l=e.target.dataset.l;if(l){keep();S.lang=l;langBar();draw()}};
 function keep(){const n=$("nm"),c=$("cl");if(n)S.name=n.value;if(c)S.cls=c.value}
 function draw(){const a=$("app");
-if(S.scr==="start"){a.innerHTML=`<div class="card"><h1>Computer Science Foundation</h1><div class="seg">${["A","B","full"].map(k=>`<button class="btn s${S.test===k?" on":""}" data-t="${k}">${tn(k)}</button>`).join("")}</div><p>${t("inf").replace("{n}",N())}</p><label>${t("n")}</label><input id="nm" value="${esc(S.name)}" maxlength="60"><label>${t("c")}</label><input id="cl" value="${esc(S.cls)}" maxlength="20"><div id="er" class="fb no" hidden>${t("need")}</div><button class="btn" id="go">${t("st")}</button> <button class="btn s" id="ad">${t("ad")}</button></div>`;
+if(S.scr==="start"){a.innerHTML=`<div class="card"><h1>Computer Science Foundation</h1><div class="seg">${["A","B","C","full"].map(k=>`<button class="btn s${S.test===k?" on":""}" data-t="${k}">${tn(k)}</button>`).join("")}</div><p>${t("inf").replace("{n}",N())}</p><label>${t("n")}</label><input id="nm" value="${esc(S.name)}" maxlength="60"><label>${t("c")}</label><input id="cl" value="${esc(S.cls)}" maxlength="20"><div id="er" class="fb no" hidden>${t("need")}</div><button class="btn" id="go">${t("st")}</button> <button class="btn s" id="ad">${t("ad")}</button></div>`;
 a.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{keep();S.test=b.dataset.t;draw()});
 $("go").onclick=()=>{keep();if(!S.name.trim()||!S.cls.trim()){$("er").hidden=false;return}S.ord=shuffle(N());S.a=Array(N()).fill(-1);S.p=0;S.to=false;S.scr="test";S.t0=Date.now();timer=setInterval(tick,1000);draw()};
 $("ad").onclick=async()=>{keep();S.scr=(S.cred&&await load())?"admin":"login";draw()}}
@@ -312,7 +385,7 @@ $("app").innerHTML=`<div class="card"><h2>${t("res")}${S.to?" — "+t("tu"):""}<
 $("ag").onclick=()=>{S.scr="start";draw()};
 $("cp").onclick=async()=>{const x=`${tn(S.test)} | ${S.name} | ${S.cls} | ${sc}/${n} (${p}%) | ${fmt(S.spent)}`;try{await navigator.clipboard.writeText(x)}catch(e){}$("cp").textContent=t("cd")}}
 async function load(){try{const x=await fetch("/api/admin",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(S.cred)});if(!x.ok)return false;S.rows=(await x.json()).rows.sort((a,b)=>b.ts-a.ts);return true}catch(e){return false}}
-const tl=k=>k==="A"||k==="B"?k:"30";
+const tl=k=>["A","B","C"].includes(k)?k:"30";
 function admin(){const r=S.rows;$("app").innerHTML=`<div class="card"><h2>${t("ad")} (${r.length})</h2><button class="btn s" id="bk" style="margin:0">${t("bk")}</button> <button class="btn s" id="rf" style="margin:0">${t("rf")}</button> <button class="btn s" id="cs" style="margin:0">${t("cs")}</button><div class="sc" style="margin-top:12px">${r.length?`<table><tr><th>#</th><th>${t("n")}</th><th>${t("c")}</th><th>${t("tt")}</th><th>${t("sc")}</th><th>%</th><th>${t("tm")}</th><th>${t("lg")}</th><th>${t("dt")}</th></tr>${r.map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.name)}</td><td>${esc(x.cls)}</td><td>${tl(x.test)}</td><td>${x.score}/${x.total}</td><td>${x.pct}%</td><td>${fmt(x.spent)}</td><td>${esc(x.lang)}</td><td>${new Date(x.ts).toLocaleString()}</td></tr>`).join("")}</table>`:`<p>${t("em")}</p>`}</div></div>`;
 $("bk").onclick=()=>{S.scr="start";draw()};$("rf").onclick=async()=>{await load();draw()};
 $("cs").onclick=()=>{const c="\ufeffname,class,test,score,percent,seconds,lang,date,answers\n"+r.map(x=>[x.name,x.cls,tl(x.test),x.score,x.pct,x.spent,x.lang,new Date(x.ts).toISOString(),x.answers].map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(",")).join("\n");const u=URL.createObjectURL(new Blob([c],{type:"text/csv"})),l=document.createElement("a");l.href=u;l.download="results.csv";l.click();URL.revokeObjectURL(u)}}
